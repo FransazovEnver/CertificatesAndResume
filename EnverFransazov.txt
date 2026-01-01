@@ -1,0 +1,38 @@
+Enver Fransazov
+0895071114 | enverfransazov@gmail.com | https://www.linkedin.com/in/enver-fransazov-398b10320/ 
+Plovdiv, Bulgaria
+
+Full Stack QA Engineer
+
+
+Summary
+
+ I started my education at SoftUni Academy in 03.2024 with QA Engineering Program.
+
+ Automation tools, Selenium, Playwright, Postman, RestSharp, and CI/CD Github actions.
+
+Understanding of Frond-End and Back-End technologies, HTML, API, REST, CSS, JSON, 
+
+ 	C sharp	, SQL.
+
+
+Education
+SoftUni Academy
+QA Automation Engineering Program
+03.2024 - 08.2025
+
+Certificates
+Back-End Test Automation
+Frond-End Test Automation
+Programming Fundamentals and Unit Testing with C#
+Programming Advanced for QA with C#
+
+Soft Skills
+Adaptable in high-pressure environments
+Strong researching skills
+
+Technical Skills
+Quality Assurance | Postman | Selenium | C Sharp | RestSharp  
+
+
+
